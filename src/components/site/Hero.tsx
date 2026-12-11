@@ -64,7 +64,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.7 }}
           className="mt-8 max-w-2xl text-base leading-relaxed text-mist/70 md:text-lg"
         >
-          A limited collection of premium villa plots in a nature-first community — designed for the
+          A limited collection of homesites in a nature-first integrated township — designed for the
           family that wants a home built on their terms, in Bengaluru&rsquo;s fastest-growing
           corridor.
         </motion.p>
